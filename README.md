@@ -12,7 +12,7 @@
 System nie tylko monitoruje ceny, ale „widzi” rzadkie warianty (naklejki Chase/Special Edition) i analizuje globalne trendy (Hype Engine), aby dostarczyć precyzyjną rekomendację: **BUY**, **PASS** lub **SCAM**.
 
 <p align="center">
-  <img src="assets/dashboard_live_radar.png" alt="Live Radar Dashboard" width="850">
+  <img src="assets/dashboard.png" alt="Live Radar Dashboard" width="850">
   <br>
   <em>Główny panel Live Radar z uaktualnianym na żywo strumieniem okazji z eBaya.</em>
 </p>
