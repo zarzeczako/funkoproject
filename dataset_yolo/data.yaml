@@ -1,0 +1,9 @@
+# Podajemy pełne, twarde ścieżki (zwróć uwagę na ukośniki / zamiast \)
+train: C:/Users/micha/Desktop/funkoproject/dataset_yolo/images
+val: C:/Users/micha/Desktop/funkoproject/dataset_yolo/images
+
+# Liczba klas
+nc: 2
+
+# Nazwy klas (MUSZĄ być w takiej kolejności, w jakiej wpisałeś je w makesense.ai!)
+names: ['SPECIAL_EDITION','CHASE', ]
